@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+{% block content %}
+<h1>Posts Lists</h1>
+<h2> posts list</h2>
+{% for post in posts%}
+<article>
+<h2>
+    <a href ={% url 'page' slug=post.slug %}>
+        {{post.title}}
+    </a>
+    </h2>
+<p> {{post.date}}</p>
+<p>{{post.body}}</p>
+</article>
+{% endfor %}
+{% endblock %}
